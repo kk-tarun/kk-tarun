@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Tarun Kumar Kushwaha 👋</h1>
 
-<p align="center"><b>Backend Software Engineer · .NET and Java · 2+ years of experience · Mumbai, India</b></p>
+<p align="center"><b>Backend Software Engineer  |  .NET and Java  |  2+ years of experience  |  Mumbai, India</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kk-tarun/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
